@@ -140,6 +140,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0169-majority-element](https://github.com/Mrun-mayee3/Leetcode_submissions/tree/main/0169-majority-element/) | Easy |
 | [0202-happy-number](https://github.com/Mrun-mayee3/Leetcode_submissions/tree/main/0202-happy-number/) | Easy |
 | [0229-majority-element-ii](https://github.com/Mrun-mayee3/Leetcode_submissions/tree/main/0229-majority-element-ii/) | Medium |
+| [0242-valid-anagram](https://github.com/Mrun-mayee3/Leetcode_submissions/tree/main/0242-valid-anagram/) | Easy |
 | [0268-missing-number](https://github.com/Mrun-mayee3/Leetcode_submissions/tree/main/0268-missing-number/) | Easy |
 | [0442-find-all-duplicates-in-an-array](https://github.com/Mrun-mayee3/Leetcode_submissions/tree/main/0442-find-all-duplicates-in-an-array/) | Medium |
 | [0496-next-greater-element-i](https://github.com/Mrun-mayee3/Leetcode_submissions/tree/main/0496-next-greater-element-i/) | Easy |
@@ -160,6 +161,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0022-generate-parentheses](https://github.com/Mrun-mayee3/Leetcode_submissions/tree/main/0022-generate-parentheses/) | Medium |
 | [0067-add-binary](https://github.com/Mrun-mayee3/Leetcode_submissions/tree/main/0067-add-binary/) | Easy |
 | [0131-palindrome-partitioning](https://github.com/Mrun-mayee3/Leetcode_submissions/tree/main/0131-palindrome-partitioning/) | Medium |
+| [0242-valid-anagram](https://github.com/Mrun-mayee3/Leetcode_submissions/tree/main/0242-valid-anagram/) | Easy |
 | [0412-fizz-buzz](https://github.com/Mrun-mayee3/Leetcode_submissions/tree/main/0412-fizz-buzz/) | Easy |
 | [0856-score-of-parentheses](https://github.com/Mrun-mayee3/Leetcode_submissions/tree/main/0856-score-of-parentheses/) | Medium |
 | [1021-remove-outermost-parentheses](https://github.com/Mrun-mayee3/Leetcode_submissions/tree/main/1021-remove-outermost-parentheses/) | Easy |
@@ -176,6 +178,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0148-sort-list](https://github.com/AnxiousDumb7/Leetcode_submissions2/tree/main/0148-sort-list/) | Medium |
 | [0169-majority-element](https://github.com/Mrun-mayee3/Leetcode_submissions/tree/main/0169-majority-element/) | Easy |
 | [0229-majority-element-ii](https://github.com/Mrun-mayee3/Leetcode_submissions/tree/main/0229-majority-element-ii/) | Medium |
+| [0242-valid-anagram](https://github.com/Mrun-mayee3/Leetcode_submissions/tree/main/0242-valid-anagram/) | Easy |
 | [0268-missing-number](https://github.com/Mrun-mayee3/Leetcode_submissions/tree/main/0268-missing-number/) | Easy |
 | [0442-find-all-duplicates-in-an-array](https://github.com/Mrun-mayee3/Leetcode_submissions/tree/main/0442-find-all-duplicates-in-an-array/) | Medium |
 | [0455-assign-cookies](https://github.com/Mrun-mayee3/Leetcode_submissions/tree/main/0455-assign-cookies/) | Easy |
